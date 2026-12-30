@@ -1,0 +1,13 @@
+{
+  "name": "funded-spark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Funded Spark - Week 1: Setup and Authentication (React + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test:backend": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

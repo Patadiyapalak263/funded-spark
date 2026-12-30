@@ -1,0 +1,24 @@
+{
+  "name": "funded-spark-backend",
+  "version": "1.0.0",
+  "description": "Funded Spark Week 1 Backend - Express, MongoDB, bcrypt, JWT",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
